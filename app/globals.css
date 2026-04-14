@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 16px;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  @apply bg-yellow-100 text-slate-800;
+}
+
+/* Ensure all sections also use yellow */
+section {
+  @apply bg-yellow-100;
+}
+
+/* Keep cards white so content stands out */
+.card {
+  @apply rounded-2xl border border-slate-200 bg-white text-slate-900 shadow-sm;
+}
